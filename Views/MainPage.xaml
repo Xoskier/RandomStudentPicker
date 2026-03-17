@@ -1,0 +1,46 @@
+﻿<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="RandomStudentPicker.Views.MainPage"
+    Title="Random Student Picker"
+    StyleClass="mainPage">
+
+    <VerticalStackLayout>
+
+        <Label Text="Class name"
+               StyleClass="labelTitle"/>
+
+        <Entry x:Name="classEntry"
+               StyleClass="inputField"
+               Placeholder="Enter class name"/>
+
+        <Button Text="Load class"
+                Clicked="LoadClass"
+                StyleClass="buttonPrimary"
+                x:Name="loadBtn"/>
+
+        <Entry x:Name="studentEntry"
+               Placeholder="Student name"
+               StyleClass="inputField"/>
+
+        <Button Text="Add student"
+                Clicked="AddStudent"
+                StyleClass="buttonPrimary"/>
+
+        <CollectionView x:Name="studentsList"
+                        StyleClass="studentList"/>
+
+        <Button Text="Draw student"
+                Clicked="DrawStudent"
+                StyleClass="buttonDraw"/>
+
+        <Label x:Name="resultLabel"
+               StyleClass="resultLabel"/>
+
+        <Button Text="Save class"
+                Clicked="SaveClass"
+                StyleClass="buttonPrimary"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

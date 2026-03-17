@@ -1,0 +1,45 @@
+﻿.mainPage {
+    background-color: #f4f6f8;
+    padding: 20;
+}
+
+.labelTitle {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.inputField {
+    border-radius: 10;
+    border-color: #3498db;
+    border-width: 2;
+    padding: 10;
+}
+
+.buttonPrimary {
+    background-color: #3498db;
+    color: white;
+    font-size: 18;
+    border-radius: 10;
+}
+
+.buttonDraw {
+    background-color: #e74c3c;
+    color: white;
+    font-size: 20;
+    border-radius: 15;
+}
+
+.resultLabel {
+    font-size: 30;
+    font-weight: bold;
+    color: #27ae60;
+    text-align: center;
+}
+
+#loadBtn {
+    background-color: #9b59b6;
+}
+
+.studentList {
+    height: 200;
+}
